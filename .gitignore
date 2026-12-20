@@ -1,0 +1,28 @@
+# Keil uVision build output (OutputDirectory in the .uvprojx file)
+/IndustrialEquipmentConditionMonitoringTerminal/MDK-ARM/IndustrialEquipmentConditionMonitoringTerminal/
+**/MDK-ARM/Objects/
+**/MDK-ARM/Listings/
+
+# Keil per-user layout, debugger state and backups
+*.uvguix.*
+*.uvoptx
+*.uvprojx.bak
+*.uvoptx.bak
+*.uvprojx.old
+*.uvoptx.old
+JLinkLog.txt
+JLinkSettings.ini
+
+# STM32CubeMX generation history (keep the .ioc project)
+.mxproject
+
+# Keil Assistant generates machine-specific include paths and logs.
+# Keep the workspace settings that enable C/C++ navigation.
+**/.vscode/*
+!/IndustrialEquipmentConditionMonitoringTerminal/MDK-ARM/.vscode/settings.json
+
+# Local caches and OS metadata
+.cache/
+Thumbs.db
+Desktop.ini
+.DS_Store
